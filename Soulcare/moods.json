@@ -1,0 +1,131 @@
+[
+  {
+    "_id": "1762661728532",
+    "userId": "test-user-123",
+    "mood": "Very Positive",
+    "confidence": 1,
+    "keywords": [
+      "happy"
+    ],
+    "message": "I'm feeling really happy today!",
+    "createdAt": "2025-11-09T04:15:28.532Z"
+  },
+  {
+    "_id": "1762661782310",
+    "userId": "test-user-123",
+    "mood": "Very Positive",
+    "confidence": 0.98,
+    "keywords": [
+      "happy",
+      "positive"
+    ],
+    "message": "I'm feeling really happy today!",
+    "createdAt": "2025-11-09T04:16:22.310Z"
+  },
+  {
+    "_id": "1762662067432",
+    "userId": "1762660050213",
+    "mood": "Positive",
+    "confidence": 0.95,
+    "keywords": [
+      "good",
+      "positive experience"
+    ],
+    "message": "I had a good day",
+    "createdAt": "2025-11-09T04:21:07.432Z"
+  },
+  {
+    "_id": "1762662108348",
+    "userId": "1762660050213",
+    "mood": "Negative",
+    "confidence": 0.95,
+    "keywords": [
+      "stressed"
+    ],
+    "message": "I'm stressed about work",
+    "createdAt": "2025-11-09T04:21:48.348Z"
+  },
+  {
+    "_id": "1762662156473",
+    "userId": "1762660050213",
+    "mood": "Positive",
+    "confidence": 0.7,
+    "keywords": [
+      "friendly",
+      "greeting",
+      "casual"
+    ],
+    "message": "hyy",
+    "createdAt": "2025-11-09T04:22:36.473Z"
+  },
+  {
+    "_id": "1762662190061",
+    "userId": "1762660050213",
+    "mood": "Negative",
+    "confidence": 0.95,
+    "keywords": [
+      "unwell",
+      "uneasy"
+    ],
+    "message": "yrr mujhe aaj kuch thik nhi lg rh hai",
+    "createdAt": "2025-11-09T04:23:10.061Z"
+  },
+  {
+    "_id": "1763104076324",
+    "userId": "anonymous_1763104066490",
+    "mood": "Positive",
+    "confidence": 0.95,
+    "keywords": [
+      "good",
+      "positive"
+    ],
+    "message": "I had a good day",
+    "createdAt": "2025-11-14T07:07:56.324Z"
+  },
+  {
+    "_id": "1763209620521",
+    "userId": "anonymous_1763209596995",
+    "mood": "Negative",
+    "confidence": 1,
+    "keywords": [
+      "anxious"
+    ],
+    "message": "I'm feeling anxious",
+    "createdAt": "2025-11-15T12:27:00.521Z"
+  },
+  {
+    "_id": "1763373167244",
+    "userId": "anonymous_1763373097733",
+    "mood": "Negative",
+    "confidence": 1,
+    "keywords": [
+      "stressed"
+    ],
+    "message": "I'm stressed about work",
+    "createdAt": "2025-11-17T09:52:47.244Z"
+  },
+  {
+    "_id": "1763373278125",
+    "userId": "anonymous_1763373097733",
+    "mood": "Positive",
+    "confidence": 1,
+    "keywords": [
+      "positive",
+      "contentment"
+    ],
+    "message": "I had a good day",
+    "createdAt": "2025-11-17T09:54:38.125Z"
+  },
+  {
+    "_id": "1763373462472",
+    "userId": "anonymous_1763373097733",
+    "mood": "Positive",
+    "confidence": 1,
+    "keywords": [
+      "good",
+      "satisfied"
+    ],
+    "message": "I had a good day",
+    "createdAt": "2025-11-17T09:57:42.472Z"
+  }
+]

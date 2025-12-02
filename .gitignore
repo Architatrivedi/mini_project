@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+Soulcare/node_modules/
+
+# Python cache
+__pycache__/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints
+.ipynb_checkpoints/
